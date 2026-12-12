@@ -3190,3 +3190,1011 @@ For CI servers and headless environments, generate a new token with firebase log
     at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
 [error] 
 [error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-01T09:13:00.555Z] ----------------------------------------------------------------------
+[debug] [2026-12-01T09:13:00.557Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-01T09:13:00.557Z] CLI Version:   15.37.0
+[debug] [2026-12-01T09:13:00.557Z] Platform:      linux
+[debug] [2026-12-01T09:13:00.557Z] Node Version:  v24.22.1
+[debug] [2026-12-01T09:13:00.557Z] Detected Agent: unknown
+[debug] [2026-12-01T09:13:00.557Z] Time:          Tue Dec 01 2026 04:13:00 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-01T09:13:00.557Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-01T09:13:00.562Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T09:13:00.562Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-01T09:13:00.573Z] No OAuth tokens found
+[debug] [2026-12-01T09:13:00.573Z] No OAuth tokens found
+[debug] [2026-12-01T09:13:00.573Z] > refreshing access token with scopes: []
+[debug] [2026-12-01T09:13:00.575Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-01T09:13:00.575Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-01T09:13:00.680Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-01T09:13:00.680Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-01T09:13:00.681Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-01T09:13:00.682Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:53:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:209:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:156:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-01T13:29:42.180Z] ----------------------------------------------------------------------
+[debug] [2026-12-01T13:29:42.182Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-01T13:29:42.182Z] CLI Version:   15.37.0
+[debug] [2026-12-01T13:29:42.182Z] Platform:      linux
+[debug] [2026-12-01T13:29:42.182Z] Node Version:  v24.22.1
+[debug] [2026-12-01T13:29:42.182Z] Detected Agent: unknown
+[debug] [2026-12-01T13:29:42.182Z] Time:          Tue Dec 01 2026 08:29:42 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-01T13:29:42.182Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-01T13:29:42.186Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T13:29:42.187Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-01T13:29:42.197Z] No OAuth tokens found
+[debug] [2026-12-01T13:29:42.198Z] No OAuth tokens found
+[debug] [2026-12-01T13:29:42.198Z] > refreshing access token with scopes: []
+[debug] [2026-12-01T13:29:42.199Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-01T13:29:42.199Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-01T13:29:42.329Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-01T13:29:42.330Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-01T13:29:42.330Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-01T13:29:42.332Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:53:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:209:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:156:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-01T19:32:43.823Z] ----------------------------------------------------------------------
+[debug] [2026-12-01T19:32:43.824Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-01T19:32:43.825Z] CLI Version:   15.37.0
+[debug] [2026-12-01T19:32:43.825Z] Platform:      linux
+[debug] [2026-12-01T19:32:43.825Z] Node Version:  v24.22.1
+[debug] [2026-12-01T19:32:43.825Z] Detected Agent: unknown
+[debug] [2026-12-01T19:32:43.825Z] Time:          Tue Dec 01 2026 14:32:43 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-01T19:32:43.825Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-01T19:32:43.830Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T19:32:43.830Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-01T19:32:43.841Z] No OAuth tokens found
+[debug] [2026-12-01T19:32:43.841Z] No OAuth tokens found
+[debug] [2026-12-01T19:32:43.841Z] > refreshing access token with scopes: []
+[debug] [2026-12-01T19:32:43.843Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-01T19:32:43.844Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-01T19:32:43.940Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-01T19:32:43.941Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-01T19:32:43.941Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-01T19:32:43.942Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:53:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:209:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:156:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-02T13:34:29.538Z] ----------------------------------------------------------------------
+[debug] [2026-12-02T13:34:29.540Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-02T13:34:29.540Z] CLI Version:   15.37.0
+[debug] [2026-12-02T13:34:29.540Z] Platform:      linux
+[debug] [2026-12-02T13:34:29.540Z] Node Version:  v24.22.1
+[debug] [2026-12-02T13:34:29.541Z] Detected Agent: unknown
+[debug] [2026-12-02T13:34:29.541Z] Time:          Wed Dec 02 2026 08:34:29 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-02T13:34:29.541Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-02T13:34:29.545Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-02T13:34:29.545Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-02T13:34:29.554Z] No OAuth tokens found
+[debug] [2026-12-02T13:34:29.554Z] No OAuth tokens found
+[debug] [2026-12-02T13:34:29.554Z] > refreshing access token with scopes: []
+[debug] [2026-12-02T13:34:29.556Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-02T13:34:29.556Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-02T13:34:29.656Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-02T13:34:29.656Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-02T13:34:29.656Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-02T13:34:29.658Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:53:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:209:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:156:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-02T19:31:53.238Z] ----------------------------------------------------------------------
+[debug] [2026-12-02T19:31:53.239Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-02T19:31:53.240Z] CLI Version:   15.37.0
+[debug] [2026-12-02T19:31:53.240Z] Platform:      linux
+[debug] [2026-12-02T19:31:53.240Z] Node Version:  v24.22.1
+[debug] [2026-12-02T19:31:53.240Z] Detected Agent: unknown
+[debug] [2026-12-02T19:31:53.240Z] Time:          Wed Dec 02 2026 14:31:53 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-02T19:31:53.240Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-02T19:31:53.244Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-02T19:31:53.244Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-02T19:31:53.253Z] No OAuth tokens found
+[debug] [2026-12-02T19:31:53.253Z] No OAuth tokens found
+[debug] [2026-12-02T19:31:53.253Z] > refreshing access token with scopes: []
+[debug] [2026-12-02T19:31:53.255Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-02T19:31:53.255Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-02T19:31:53.339Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-02T19:31:53.339Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-02T19:31:53.339Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-02T19:31:53.340Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:53:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:209:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:156:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-03T13:30:09.784Z] ----------------------------------------------------------------------
+[debug] [2026-12-03T13:30:09.786Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-03T13:30:09.786Z] CLI Version:   15.38.0
+[debug] [2026-12-03T13:30:09.787Z] Platform:      linux
+[debug] [2026-12-03T13:30:09.787Z] Node Version:  v24.22.1
+[debug] [2026-12-03T13:30:09.787Z] Detected Agent: unknown
+[debug] [2026-12-03T13:30:09.787Z] Time:          Thu Dec 03 2026 08:30:09 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-03T13:30:09.787Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-03T13:30:09.793Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-03T13:30:09.793Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-03T13:30:09.805Z] No OAuth tokens found
+[debug] [2026-12-03T13:30:09.806Z] No OAuth tokens found
+[debug] [2026-12-03T13:30:09.806Z] > refreshing access token with scopes: []
+[debug] [2026-12-03T13:30:09.808Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-03T13:30:09.808Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-03T13:30:09.906Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-03T13:30:09.906Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-03T13:30:09.907Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-03T13:30:09.908Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-03T19:34:57.295Z] ----------------------------------------------------------------------
+[debug] [2026-12-03T19:34:57.296Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-03T19:34:57.297Z] CLI Version:   15.38.0
+[debug] [2026-12-03T19:34:57.297Z] Platform:      linux
+[debug] [2026-12-03T19:34:57.297Z] Node Version:  v24.22.1
+[debug] [2026-12-03T19:34:57.297Z] Detected Agent: unknown
+[debug] [2026-12-03T19:34:57.297Z] Time:          Thu Dec 03 2026 14:34:57 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-03T19:34:57.297Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-03T19:34:57.301Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-03T19:34:57.301Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-03T19:34:57.311Z] No OAuth tokens found
+[debug] [2026-12-03T19:34:57.312Z] No OAuth tokens found
+[debug] [2026-12-03T19:34:57.312Z] > refreshing access token with scopes: []
+[debug] [2026-12-03T19:34:57.314Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-03T19:34:57.314Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-03T19:34:57.416Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-03T19:34:57.416Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-03T19:34:57.416Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-03T19:34:57.417Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-04T13:34:00.883Z] ----------------------------------------------------------------------
+[debug] [2026-12-04T13:34:00.886Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-04T13:34:00.886Z] CLI Version:   15.38.1
+[debug] [2026-12-04T13:34:00.886Z] Platform:      linux
+[debug] [2026-12-04T13:34:00.886Z] Node Version:  v24.22.1
+[debug] [2026-12-04T13:34:00.886Z] Detected Agent: unknown
+[debug] [2026-12-04T13:34:00.886Z] Time:          Fri Dec 04 2026 08:34:00 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-04T13:34:00.886Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-04T13:34:00.890Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-04T13:34:00.891Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-04T13:34:00.902Z] No OAuth tokens found
+[debug] [2026-12-04T13:34:00.902Z] No OAuth tokens found
+[debug] [2026-12-04T13:34:00.902Z] > refreshing access token with scopes: []
+[debug] [2026-12-04T13:34:00.904Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-04T13:34:00.904Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-04T13:34:01.034Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-04T13:34:01.034Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-04T13:34:01.034Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-04T13:34:01.036Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-04T19:33:26.405Z] ----------------------------------------------------------------------
+[debug] [2026-12-04T19:33:26.407Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-04T19:33:26.407Z] CLI Version:   15.38.1
+[debug] [2026-12-04T19:33:26.407Z] Platform:      linux
+[debug] [2026-12-04T19:33:26.407Z] Node Version:  v24.22.1
+[debug] [2026-12-04T19:33:26.407Z] Detected Agent: unknown
+[debug] [2026-12-04T19:33:26.407Z] Time:          Fri Dec 04 2026 14:33:26 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-04T19:33:26.407Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-04T19:33:26.411Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-04T19:33:26.412Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-04T19:33:26.422Z] No OAuth tokens found
+[debug] [2026-12-04T19:33:26.422Z] No OAuth tokens found
+[debug] [2026-12-04T19:33:26.422Z] > refreshing access token with scopes: []
+[debug] [2026-12-04T19:33:26.424Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-04T19:33:26.424Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-04T19:33:26.540Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-04T19:33:26.541Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-04T19:33:26.541Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-04T19:33:26.542Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-05T13:35:59.219Z] ----------------------------------------------------------------------
+[debug] [2026-12-05T13:35:59.220Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-05T13:35:59.221Z] CLI Version:   15.38.1
+[debug] [2026-12-05T13:35:59.221Z] Platform:      linux
+[debug] [2026-12-05T13:35:59.221Z] Node Version:  v24.22.1
+[debug] [2026-12-05T13:35:59.221Z] Detected Agent: unknown
+[debug] [2026-12-05T13:35:59.221Z] Time:          Sat Dec 05 2026 08:35:59 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-05T13:35:59.221Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-05T13:35:59.224Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-05T13:35:59.225Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-05T13:35:59.234Z] No OAuth tokens found
+[debug] [2026-12-05T13:35:59.234Z] No OAuth tokens found
+[debug] [2026-12-05T13:35:59.234Z] > refreshing access token with scopes: []
+[debug] [2026-12-05T13:35:59.236Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-05T13:35:59.236Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-05T13:35:59.337Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-05T13:35:59.337Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-05T13:35:59.337Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-05T13:35:59.338Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-05T19:30:53.686Z] ----------------------------------------------------------------------
+[debug] [2026-12-05T19:30:53.688Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-05T19:30:53.688Z] CLI Version:   15.38.1
+[debug] [2026-12-05T19:30:53.688Z] Platform:      linux
+[debug] [2026-12-05T19:30:53.688Z] Node Version:  v24.22.1
+[debug] [2026-12-05T19:30:53.688Z] Detected Agent: unknown
+[debug] [2026-12-05T19:30:53.688Z] Time:          Sat Dec 05 2026 14:30:53 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-05T19:30:53.689Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-05T19:30:53.692Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-05T19:30:53.692Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-05T19:30:53.702Z] No OAuth tokens found
+[debug] [2026-12-05T19:30:53.703Z] No OAuth tokens found
+[debug] [2026-12-05T19:30:53.703Z] > refreshing access token with scopes: []
+[debug] [2026-12-05T19:30:53.704Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-05T19:30:53.704Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-05T19:30:53.834Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-05T19:30:53.834Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-05T19:30:53.834Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-05T19:30:53.835Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-06T13:33:44.119Z] ----------------------------------------------------------------------
+[debug] [2026-12-06T13:33:44.121Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-06T13:33:44.121Z] CLI Version:   15.38.1
+[debug] [2026-12-06T13:33:44.121Z] Platform:      linux
+[debug] [2026-12-06T13:33:44.121Z] Node Version:  v24.22.1
+[debug] [2026-12-06T13:33:44.121Z] Detected Agent: unknown
+[debug] [2026-12-06T13:33:44.121Z] Time:          Sun Dec 06 2026 08:33:44 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-06T13:33:44.121Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-06T13:33:44.125Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-06T13:33:44.125Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-06T13:33:44.135Z] No OAuth tokens found
+[debug] [2026-12-06T13:33:44.135Z] No OAuth tokens found
+[debug] [2026-12-06T13:33:44.135Z] > refreshing access token with scopes: []
+[debug] [2026-12-06T13:33:44.137Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-06T13:33:44.137Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-06T13:33:44.237Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-06T13:33:44.238Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-06T13:33:44.238Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-06T13:33:44.239Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-06T19:32:55.831Z] ----------------------------------------------------------------------
+[debug] [2026-12-06T19:32:55.833Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-06T19:32:55.833Z] CLI Version:   15.38.1
+[debug] [2026-12-06T19:32:55.833Z] Platform:      linux
+[debug] [2026-12-06T19:32:55.833Z] Node Version:  v24.22.1
+[debug] [2026-12-06T19:32:55.833Z] Detected Agent: unknown
+[debug] [2026-12-06T19:32:55.833Z] Time:          Sun Dec 06 2026 14:32:55 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-06T19:32:55.833Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-06T19:32:55.837Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-06T19:32:55.837Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-06T19:32:55.847Z] No OAuth tokens found
+[debug] [2026-12-06T19:32:55.847Z] No OAuth tokens found
+[debug] [2026-12-06T19:32:55.848Z] > refreshing access token with scopes: []
+[debug] [2026-12-06T19:32:55.849Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-06T19:32:55.849Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-06T19:32:55.945Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-06T19:32:55.945Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-06T19:32:55.945Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-06T19:32:55.947Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-07T13:36:39.263Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T13:36:39.265Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-07T13:36:39.265Z] CLI Version:   15.38.1
+[debug] [2026-12-07T13:36:39.265Z] Platform:      linux
+[debug] [2026-12-07T13:36:39.266Z] Node Version:  v24.22.1
+[debug] [2026-12-07T13:36:39.266Z] Detected Agent: unknown
+[debug] [2026-12-07T13:36:39.266Z] Time:          Mon Dec 07 2026 08:36:39 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-07T13:36:39.266Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T13:36:39.270Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T13:36:39.271Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-07T13:36:39.283Z] No OAuth tokens found
+[debug] [2026-12-07T13:36:39.283Z] No OAuth tokens found
+[debug] [2026-12-07T13:36:39.283Z] > refreshing access token with scopes: []
+[debug] [2026-12-07T13:36:39.285Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-07T13:36:39.285Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-07T13:36:39.383Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-07T13:36:39.383Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-07T13:36:39.383Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-07T13:36:39.385Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-07T19:28:53.066Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T19:28:53.068Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-07T19:28:53.068Z] CLI Version:   15.38.1
+[debug] [2026-12-07T19:28:53.068Z] Platform:      linux
+[debug] [2026-12-07T19:28:53.068Z] Node Version:  v24.22.1
+[debug] [2026-12-07T19:28:53.068Z] Detected Agent: unknown
+[debug] [2026-12-07T19:28:53.068Z] Time:          Mon Dec 07 2026 14:28:53 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-07T19:28:53.068Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T19:28:53.073Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-07T19:28:53.073Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-07T19:28:53.085Z] No OAuth tokens found
+[debug] [2026-12-07T19:28:53.085Z] No OAuth tokens found
+[debug] [2026-12-07T19:28:53.085Z] > refreshing access token with scopes: []
+[debug] [2026-12-07T19:28:53.087Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-07T19:28:53.087Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-07T19:28:53.185Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-07T19:28:53.186Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-07T19:28:53.186Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-07T19:28:53.187Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-08T13:29:10.636Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T13:29:10.639Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-08T13:29:10.639Z] CLI Version:   15.38.1
+[debug] [2026-12-08T13:29:10.639Z] Platform:      linux
+[debug] [2026-12-08T13:29:10.639Z] Node Version:  v24.22.1
+[debug] [2026-12-08T13:29:10.639Z] Detected Agent: unknown
+[debug] [2026-12-08T13:29:10.639Z] Time:          Tue Dec 08 2026 08:29:10 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-08T13:29:10.639Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T13:29:10.645Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T13:29:10.645Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-08T13:29:10.660Z] No OAuth tokens found
+[debug] [2026-12-08T13:29:10.660Z] No OAuth tokens found
+[debug] [2026-12-08T13:29:10.660Z] > refreshing access token with scopes: []
+[debug] [2026-12-08T13:29:10.662Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-08T13:29:10.662Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-08T13:29:10.779Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-08T13:29:10.779Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-08T13:29:10.779Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-08T13:29:10.781Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-08T19:31:25.484Z] ----------------------------------------------------------------------
+[debug] [2026-12-08T19:31:25.486Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-08T19:31:25.486Z] CLI Version:   15.38.1
+[debug] [2026-12-08T19:31:25.486Z] Platform:      linux
+[debug] [2026-12-08T19:31:25.486Z] Node Version:  v24.22.1
+[debug] [2026-12-08T19:31:25.486Z] Detected Agent: unknown
+[debug] [2026-12-08T19:31:25.486Z] Time:          Tue Dec 08 2026 14:31:25 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-08T19:31:25.486Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-08T19:31:25.491Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T19:31:25.491Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-08T19:31:25.503Z] No OAuth tokens found
+[debug] [2026-12-08T19:31:25.503Z] No OAuth tokens found
+[debug] [2026-12-08T19:31:25.503Z] > refreshing access token with scopes: []
+[debug] [2026-12-08T19:31:25.505Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-08T19:31:25.505Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-08T19:31:25.605Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-08T19:31:25.606Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-08T19:31:25.606Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-08T19:31:25.607Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-09T13:34:22.790Z] ----------------------------------------------------------------------
+[debug] [2026-12-09T13:34:22.792Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-09T13:34:22.793Z] CLI Version:   15.38.1
+[debug] [2026-12-09T13:34:22.793Z] Platform:      linux
+[debug] [2026-12-09T13:34:22.793Z] Node Version:  v24.22.1
+[debug] [2026-12-09T13:34:22.793Z] Detected Agent: unknown
+[debug] [2026-12-09T13:34:22.793Z] Time:          Wed Dec 09 2026 08:34:22 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-09T13:34:22.793Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-09T13:34:22.798Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-09T13:34:22.799Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-09T13:34:22.812Z] No OAuth tokens found
+[debug] [2026-12-09T13:34:22.812Z] No OAuth tokens found
+[debug] [2026-12-09T13:34:22.812Z] > refreshing access token with scopes: []
+[debug] [2026-12-09T13:34:22.815Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-09T13:34:22.815Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-09T13:34:22.914Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-09T13:34:22.914Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-09T13:34:22.914Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-09T13:34:22.916Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-09T19:27:22.992Z] ----------------------------------------------------------------------
+[debug] [2026-12-09T19:27:22.994Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-09T19:27:22.994Z] CLI Version:   15.38.1
+[debug] [2026-12-09T19:27:22.994Z] Platform:      linux
+[debug] [2026-12-09T19:27:22.994Z] Node Version:  v24.22.1
+[debug] [2026-12-09T19:27:22.994Z] Detected Agent: unknown
+[debug] [2026-12-09T19:27:22.995Z] Time:          Wed Dec 09 2026 14:27:22 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-09T19:27:22.995Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-09T19:27:23.000Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-09T19:27:23.000Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-09T19:27:23.015Z] No OAuth tokens found
+[debug] [2026-12-09T19:27:23.015Z] No OAuth tokens found
+[debug] [2026-12-09T19:27:23.015Z] > refreshing access token with scopes: []
+[debug] [2026-12-09T19:27:23.018Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-09T19:27:23.018Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-09T19:27:23.105Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-09T19:27:23.106Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-09T19:27:23.106Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-09T19:27:23.108Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-10T13:35:19.605Z] ----------------------------------------------------------------------
+[debug] [2026-12-10T13:35:19.607Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-10T13:35:19.607Z] CLI Version:   15.39.0
+[debug] [2026-12-10T13:35:19.607Z] Platform:      linux
+[debug] [2026-12-10T13:35:19.607Z] Node Version:  v24.22.1
+[debug] [2026-12-10T13:35:19.607Z] Detected Agent: unknown
+[debug] [2026-12-10T13:35:19.607Z] Time:          Thu Dec 10 2026 08:35:19 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-10T13:35:19.607Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-10T13:35:19.611Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-10T13:35:19.611Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-10T13:35:19.620Z] No OAuth tokens found
+[debug] [2026-12-10T13:35:19.620Z] No OAuth tokens found
+[debug] [2026-12-10T13:35:19.621Z] > refreshing access token with scopes: []
+[debug] [2026-12-10T13:35:19.622Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-10T13:35:19.622Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T13:35:19.719Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-10T13:35:19.719Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-10T13:35:19.719Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-10T13:35:19.720Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-10T19:24:45.758Z] ----------------------------------------------------------------------
+[debug] [2026-12-10T19:24:45.760Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-10T19:24:45.760Z] CLI Version:   15.39.0
+[debug] [2026-12-10T19:24:45.761Z] Platform:      linux
+[debug] [2026-12-10T19:24:45.761Z] Node Version:  v24.22.1
+[debug] [2026-12-10T19:24:45.761Z] Detected Agent: unknown
+[debug] [2026-12-10T19:24:45.761Z] Time:          Thu Dec 10 2026 14:24:45 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-10T19:24:45.761Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-10T19:24:45.766Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-10T19:24:45.766Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-10T19:24:45.778Z] No OAuth tokens found
+[debug] [2026-12-10T19:24:45.778Z] No OAuth tokens found
+[debug] [2026-12-10T19:24:45.778Z] > refreshing access token with scopes: []
+[debug] [2026-12-10T19:24:45.780Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-10T19:24:45.780Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T19:24:45.885Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-10T19:24:45.885Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-10T19:24:45.885Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-10T19:24:45.886Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-11T13:30:33.557Z] ----------------------------------------------------------------------
+[debug] [2026-12-11T13:30:33.559Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-11T13:30:33.559Z] CLI Version:   15.39.0
+[debug] [2026-12-11T13:30:33.559Z] Platform:      linux
+[debug] [2026-12-11T13:30:33.559Z] Node Version:  v24.22.1
+[debug] [2026-12-11T13:30:33.559Z] Detected Agent: unknown
+[debug] [2026-12-11T13:30:33.560Z] Time:          Fri Dec 11 2026 08:30:33 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-11T13:30:33.560Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-11T13:30:33.565Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-11T13:30:33.566Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-11T13:30:33.580Z] No OAuth tokens found
+[debug] [2026-12-11T13:30:33.580Z] No OAuth tokens found
+[debug] [2026-12-11T13:30:33.580Z] > refreshing access token with scopes: []
+[debug] [2026-12-11T13:30:33.582Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-11T13:30:33.582Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-11T13:30:33.682Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-11T13:30:33.682Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-11T13:30:33.682Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-11T13:30:33.684Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-11T19:27:43.882Z] ----------------------------------------------------------------------
+[debug] [2026-12-11T19:27:43.884Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-11T19:27:43.884Z] CLI Version:   15.39.0
+[debug] [2026-12-11T19:27:43.885Z] Platform:      linux
+[debug] [2026-12-11T19:27:43.885Z] Node Version:  v24.22.1
+[debug] [2026-12-11T19:27:43.885Z] Detected Agent: unknown
+[debug] [2026-12-11T19:27:43.885Z] Time:          Fri Dec 11 2026 14:27:43 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-11T19:27:43.885Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-11T19:27:43.889Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-11T19:27:43.889Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-11T19:27:43.901Z] No OAuth tokens found
+[debug] [2026-12-11T19:27:43.901Z] No OAuth tokens found
+[debug] [2026-12-11T19:27:43.901Z] > refreshing access token with scopes: []
+[debug] [2026-12-11T19:27:43.903Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-11T19:27:43.903Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-11T19:27:44.010Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-11T19:27:44.011Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-11T19:27:44.011Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-11T19:27:44.012Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-12-12T13:33:37.907Z] ----------------------------------------------------------------------
+[debug] [2026-12-12T13:33:37.908Z] Command:       /usr/local/lib/nodejs/node /home/box/.npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase projects:list --account juicystoriesdrama@gmail.com --json
+[debug] [2026-12-12T13:33:37.908Z] CLI Version:   15.39.0
+[debug] [2026-12-12T13:33:37.909Z] Platform:      linux
+[debug] [2026-12-12T13:33:37.909Z] Node Version:  v24.22.1
+[debug] [2026-12-12T13:33:37.909Z] Detected Agent: unknown
+[debug] [2026-12-12T13:33:37.909Z] Time:          Sat Dec 12 2026 08:33:37 GMT-0500 (Eastern Standard Time)
+[debug] [2026-12-12T13:33:37.909Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-12T13:33:37.913Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-12T13:33:37.913Z] > authorizing via signed-in user (juicystoriesdrama@gmail.com)
+[debug] [2026-12-12T13:33:37.923Z] No OAuth tokens found
+[debug] [2026-12-12T13:33:37.924Z] No OAuth tokens found
+[debug] [2026-12-12T13:33:37.924Z] > refreshing access token with scopes: []
+[debug] [2026-12-12T13:33:37.925Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-12T13:33:37.926Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-12T13:33:38.007Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 403
+[debug] [2026-12-12T13:33:38.007Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-12T13:33:38.007Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-12T13:33:38.008Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/auth.js:618:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async getAccessToken (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:55:18)
+    at async Client.addAuthHeader (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:263:21)
+    at async Client.request (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/apiv2.js:210:34)
+    at async getProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:301:17)
+    at async getFirebaseProjectPage (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:318:23)
+    at async listFirebaseProjects (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/management/projects.js:347:29)
+    at async Command.actionFn (/home/box/.npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/commands/projects-list.js:51:20)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
