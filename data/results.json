@@ -1,4 +1,134 @@
 {
  "about": "RimRunnerConnecticut 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
- "finals": {}
+ "finals": {
+  "088a7d12-d971-47ef-bc55-0f91736db8b5": {
+   "awayMp": "7340fd12-88ef-471c-a214-606278ff2661",
+   "awayScore": 77,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0002",
+   "homeMp": "e902fe0a-6abd-4375-8e67-a71ce2130ad2",
+   "homeScore": 38,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "0b74a5f3-001b-4196-ab85-593a15a8b2f5": {
+   "awayMp": "1b7ffea2-c859-4bd8-9c49-4b63eac46955",
+   "awayScore": 47,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0026",
+   "homeMp": "f3538192-922d-4179-a4be-e81af6238b24",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "15e77f19-5772-4cb0-b90d-a14f2a3770aa": {
+   "awayMp": "3b2e2894-4a45-4b6d-808a-1757d127ff4f",
+   "awayScore": 49,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0015",
+   "homeMp": "b9a00000-0b3d-40ce-a415-e03f3c4b3d7a",
+   "homeScore": 83,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "2c8a7663-47b0-477a-92e5-c1ef7dba49f4": {
+   "awayMp": "280ddd71-790a-4155-9b3f-ccd0ed9be00f",
+   "awayScore": 85,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0020",
+   "homeMp": "e354eb0d-abae-43ed-b919-3c81018de5c3",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "3cae505f-e9a7-4219-9a07-9c4e3725ae65": {
+   "awayMp": "07e6d09a-dbce-4543-9086-d38fc311b90e",
+   "awayScore": 61,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0007",
+   "homeMp": "0b0fd147-fa36-4e37-a7d2-bb0c960ed5c8",
+   "homeScore": 55,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "5a3e8059-f0bf-4ce8-91d7-aaf7ec97fc76": {
+   "awayMp": "627d2b66-a5b9-49b4-9cd9-0129a92e8d65",
+   "awayScore": 34,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0024",
+   "homeMp": "04784ae6-db21-49b8-8f89-7b1b10ba63ac",
+   "homeScore": 50,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "747443ba-ff21-4620-94eb-a06906357080": {
+   "awayMp": "13f9c4c0-9d49-4cb1-957e-4127883079d0",
+   "awayScore": 60,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0003",
+   "homeMp": "304bc27c-5c6f-41ab-9ceb-cba709c461bc",
+   "homeScore": 39,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "a45c17fa-fc0a-4a69-aed0-1dd732aed7f3": {
+   "awayMp": "85979535-9ecf-4387-920f-0f5bdf958e5d",
+   "awayScore": 69,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0008",
+   "homeMp": "88612c20-52eb-40c0-a79a-241c0e0688ba",
+   "homeScore": 33,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "f0ee2ed7-0131-4b22-b631-067619711eb7": {
+   "awayMp": "a1bf7dd8-93a8-4401-94a9-e26b1bac259e",
+   "awayScore": 50,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "homeMp": "7fe90be5-8fc8-438e-9cb6-082a7352e19d",
+   "homeScore": 38,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
+  "f8ff688b-5207-4094-87e4-f4df850a2d44": {
+   "awayMp": "4d4b8a01-9252-43fc-8444-bf663223eb07",
+   "awayScore": 100,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ct26-0004",
+   "homeMp": "922546cf-75b0-45fa-bf75-124f46ccd0a3",
+   "homeScore": 21,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  }
+ }
 }
